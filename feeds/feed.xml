@@ -4,16 +4,16 @@
         <description><![CDATA[Latest news from BBC Sky at Night Magazine, BBC Science Focus, and Discover Wildlife]]></description>
         <link>https://example.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 16:12:04 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 21:46:16 GMT</lastBuildDate>
         <atom:link href="https://example.com/feeds/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 16:11:50 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 21:45:58 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
             <title><![CDATA[Rise times for the Christmas Eve Supermoon. Don't miss the biggest, brightest full Moon of 2026]]></title>
             <description><![CDATA[Key times for the rise of the Christmas Eve supermoon]]></description>
             <link>https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026-rise-times</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026-rise-times</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/382cc492-1ad2-4005-86ec-7b6dec860c5e/thumbnails/5c1e7fe0-ac01-477e-a1e7-5f9d77b9aac8.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/382cc492-1ad2-4005-86ec-7b6dec860c5e/thumbnails/5c1e7fe0-ac01-477e-a1e7-5f9d77b9aac8.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -22,7 +22,7 @@
             <description><![CDATA[Professional astronomer Shannon Schmoll reveals top tips for beginners for seeing the Christmas Eve Supermoon 2026]]></description>
             <link>https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-astronomer-reveals-key-tips</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-astronomer-reveals-key-tips</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/22edc4f1-b630-4749-8d14-9c4dc23750e2/thumbnails/0b1e7408-3b1b-439f-a639-cce15f1b1dc4.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/22edc4f1-b630-4749-8d14-9c4dc23750e2/thumbnails/0b1e7408-3b1b-439f-a639-cce15f1b1dc4.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -31,7 +31,7 @@
             <description><![CDATA[A Christmas Eve supermoon will rise on the evening of December 24, 2026, marking one of the biggest, brightest full Moons of the year]]></description>
             <link>https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/christmas-eve-supermoon-2026</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/407bcbe3-270c-48d6-981f-a0204f27ab83/thumbnails/275d9e78-ea67-4f3e-a016-222079be73c5.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/407bcbe3-270c-48d6-981f-a0204f27ab83/thumbnails/275d9e78-ea67-4f3e-a016-222079be73c5.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -40,7 +40,7 @@
             <description><![CDATA[We’ve already launched the first time travellers. Deep-space probes like Voyager show relativity in action.]]></description>
             <link>https://www.skyatnightmagazine.com/space-science/voyager-probes-are-real-life-time-travellers</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/space-science/voyager-probes-are-real-life-time-travellers</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/f26365d9-9d26-4dab-b142-26a46192721c/thumbnails/0fe9e2c3-b376-45cb-b713-8bc347bac26a.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/f26365d9-9d26-4dab-b142-26a46192721c/thumbnails/0fe9e2c3-b376-45cb-b713-8bc347bac26a.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -49,7 +49,7 @@
             <description><![CDATA[The Star of Bethlehem can't have been a real celestial object, according to a new study]]></description>
             <link>https://www.skyatnightmagazine.com/news/star-of-bethlehem-wasnt-real</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/star-of-bethlehem-wasnt-real</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/4020e380-4ba3-48d9-8b07-52ead0751aba/thumbnails/05199226-2cd4-4337-a04e-c5d7c8d6eb90.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/4020e380-4ba3-48d9-8b07-52ead0751aba/thumbnails/05199226-2cd4-4337-a04e-c5d7c8d6eb90.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -58,7 +58,7 @@
             <description><![CDATA[An update on Artemis III, which launches in 2027. Is it going to the Moon? What will it do? The story of the mission so far]]></description>
             <link>https://www.skyatnightmagazine.com/news/artemis-iii-december-2026-update</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/artemis-iii-december-2026-update</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/8723d42a-f3fa-4b36-b906-5d2fddb8da97/thumbnails/e12a73e4-c781-4c21-b90b-d22d3ad3ad3a.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/8723d42a-f3fa-4b36-b906-5d2fddb8da97/thumbnails/e12a73e4-c781-4c21-b90b-d22d3ad3ad3a.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -67,7 +67,7 @@
             <description><![CDATA[Scientists have detected a radio signal from a star 11.5 lightyears distant, one of the nearest planet-hosting stars to Earth]]></description>
             <link>https://www.skyatnightmagazine.com/news/gj-725a-radio-signal-detection-lofar</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/gj-725a-radio-signal-detection-lofar</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/e5852932-f52d-471c-a8e1-0274fd5c9f7f/thumbnails/1687cddc-c01d-4afe-8ead-969d7ca8794d.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/e5852932-f52d-471c-a8e1-0274fd5c9f7f/thumbnails/1687cddc-c01d-4afe-8ead-969d7ca8794d.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -76,7 +76,7 @@
             <description><![CDATA[How satellites in space help us predict a white Christmas]]></description>
             <link>https://www.skyatnightmagazine.com/news/white-christmas-uk-2026-forecast</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/white-christmas-uk-2026-forecast</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/d400ac19-4997-41be-b029-f1ea05518e29/thumbnails/641631bc-6f51-4580-ab79-0b4b845f184d.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/d400ac19-4997-41be-b029-f1ea05518e29/thumbnails/641631bc-6f51-4580-ab79-0b4b845f184d.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -85,7 +85,7 @@
             <description><![CDATA[Match Moon phases in the Half Moon Google Doodle game]]></description>
             <link>https://www.skyatnightmagazine.com/news/half-moon-google-doodle</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/half-moon-google-doodle</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/cfe05e88-d046-4137-839f-fc09505fcf70/thumbnails/266d3732-4727-4043-90ad-2308ff63d95e.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/cfe05e88-d046-4137-839f-fc09505fcf70/thumbnails/266d3732-4727-4043-90ad-2308ff63d95e.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -94,7 +94,7 @@
             <description><![CDATA[Barnard b is a rocky exoplanet discovered around Barnard's star, half the mass of Venus]]></description>
             <link>https://www.skyatnightmagazine.com/space-science/exoplanet-barnard-b-discovery</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/space-science/exoplanet-barnard-b-discovery</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/b4a0c00a-2407-46f1-a676-e78af8b31c42/thumbnails/c5b4415d-3566-4db9-81f5-f612559b75c9.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/b4a0c00a-2407-46f1-a676-e78af8b31c42/thumbnails/c5b4415d-3566-4db9-81f5-f612559b75c9.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -103,7 +103,7 @@
             <description><![CDATA[Quick facts about the Artemis II study]]></description>
             <link>https://www.skyatnightmagazine.com/news/the-artemis-ii-rocket-ripped-a-hole-in-our-planets-atmosphere</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/the-artemis-ii-rocket-ripped-a-hole-in-our-planets-atmosphere</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/c7af77fc-1644-4d54-af87-26824a0f378b/thumbnails/5ad9e16f-44c0-4747-9aec-2d686aa32ea2.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/c7af77fc-1644-4d54-af87-26824a0f378b/thumbnails/5ad9e16f-44c0-4747-9aec-2d686aa32ea2.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -112,7 +112,7 @@
             <description><![CDATA[A theory online claimed China's space agency was faking its space station – all because of a glass of water. Science debunked the theory]]></description>
             <link>https://www.skyatnightmagazine.com/news/some-said-a-glass-of-water-proved-china-faked-its-space-station</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/some-said-a-glass-of-water-proved-china-faked-its-space-station</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/af03b8bf-1f93-4f47-81f0-2d3029ecb5c0/thumbnails/b9e5b2b0-d734-499c-a61c-1f5e551d0bda.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/af03b8bf-1f93-4f47-81f0-2d3029ecb5c0/thumbnails/b9e5b2b0-d734-499c-a61c-1f5e551d0bda.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -121,7 +121,7 @@
             <description><![CDATA[Get all the info you need to see a shooting star in this 1-minute read.]]></description>
             <link>https://www.skyatnightmagazine.com/news/draconid-meteor-shower-2026-top-tips</link>
             <guid isPermaLink="true">https://www.skyatnightmagazine.com/news/draconid-meteor-shower-2026-top-tips</guid>
-            <pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:05 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/06bb0245-53b2-411a-be46-4c60f8b14f5d/thumbnails/fd825de0-db53-4ef5-9825-7da55308d57b.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/7c05fcb0-7a79-4c64-9752-81b63d70add8/06bb0245-53b2-411a-be46-4c60f8b14f5d/thumbnails/fd825de0-db53-4ef5-9825-7da55308d57b.jpg?appId=9867779f-bbeb-44ef-a0d0-ca4e39424e99&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -130,7 +130,7 @@
             <description><![CDATA[New research reveals how this tiny sea creature can transform its cells, reverse its development and begin life again]]></description>
             <link>https://www.sciencefocus.com/news/the-unusual-cellular-trick-that-lets-a-jellyfish-reverse-its-life-cycle</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/the-unusual-cellular-trick-that-lets-a-jellyfish-reverse-its-life-cycle</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/b1c911c4-888c-463b-adf8-ee0000427116/thumbnails/e2be1c27-9536-4b86-aa58-81a5002f55fb.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/b1c911c4-888c-463b-adf8-ee0000427116/thumbnails/e2be1c27-9536-4b86-aa58-81a5002f55fb.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -139,7 +139,7 @@
             <description><![CDATA[A global study has ranked the countries most at risk of severe natural disasters. And these threats are only likely to get worse]]></description>
             <link>https://www.sciencefocus.com/news/the-us-is-now-the-western-country-most-at-risk-from-natural-disasters-report-finds</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/the-us-is-now-the-western-country-most-at-risk-from-natural-disasters-report-finds</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/50afd10c-3e4d-4421-a966-56de1872bc45/thumbnails/3c91db09-361b-471a-bbec-db7f5196ecf9.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/50afd10c-3e4d-4421-a966-56de1872bc45/thumbnails/3c91db09-361b-471a-bbec-db7f5196ecf9.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -148,7 +148,7 @@
             <description><![CDATA[In a major trial, a bespoke drug made for each patient cut the risk of melanoma returning by 42 per cent]]></description>
             <link>https://www.sciencefocus.com/news/this-is-a-game-changer-experts-may-have-just-found-the-key-to-a-cancer-vaccine</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/this-is-a-game-changer-experts-may-have-just-found-the-key-to-a-cancer-vaccine</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2dc87fd6-9b90-4df9-bdcf-4c340a18641a/thumbnails/95c22d7d-ec32-48f9-8bac-93721afdf615.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2dc87fd6-9b90-4df9-bdcf-4c340a18641a/thumbnails/95c22d7d-ec32-48f9-8bac-93721afdf615.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -157,7 +157,7 @@
             <description><![CDATA[Who is the originator of the stone tool? The evidence leaves a confusing mystery.]]></description>
             <link>https://www.sciencefocus.com/news/are-we-the-only-species-to-go-through-the-stone-age-2</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/are-we-the-only-species-to-go-through-the-stone-age-2</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/7cde8a11-c1a3-4c41-830d-d9ce9f3890be/thumbnails/685fb809-01b1-4cf2-abaa-5e54d88f6a56.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/7cde8a11-c1a3-4c41-830d-d9ce9f3890be/thumbnails/685fb809-01b1-4cf2-abaa-5e54d88f6a56.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -166,7 +166,7 @@
             <description><![CDATA[And one region could be hit far harder than the rest of the planet]]></description>
             <link>https://www.sciencefocus.com/news/lightning-strike-warming-world</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/lightning-strike-warming-world</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/181e7f1e-0569-47ac-aedd-be2415f91812/thumbnails/f96eb62b-80af-4cc9-b4c0-786246a677f7.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/181e7f1e-0569-47ac-aedd-be2415f91812/thumbnails/f96eb62b-80af-4cc9-b4c0-786246a677f7.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -175,7 +175,7 @@
             <description><![CDATA[Archaeologists found 40 burnt fragments of papyrus believed to be around 3,400 years old]]></description>
             <link>https://www.sciencefocus.com/news/ancient-egyptian-curse-ritual-rubbish</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/ancient-egyptian-curse-ritual-rubbish</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/1a073e7e-7d95-4fdd-8f50-bd8112fa2964/thumbnails/6be24914-3fe8-4d23-bb20-28b5ef390167.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/1a073e7e-7d95-4fdd-8f50-bd8112fa2964/thumbnails/6be24914-3fe8-4d23-bb20-28b5ef390167.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -184,7 +184,7 @@
             <description><![CDATA[A biologist admitted he could understand why “some people might find the unusual movements amusing”]]></description>
             <link>https://www.sciencefocus.com/news/snakes-cartwheel-footage</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/snakes-cartwheel-footage</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2abcb7ab-4346-4597-9373-59f3696847d3/thumbnails/169d1593-00c0-41fa-8312-39ce77ae6a0a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2abcb7ab-4346-4597-9373-59f3696847d3/thumbnails/169d1593-00c0-41fa-8312-39ce77ae6a0a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -193,7 +193,7 @@
             <description><![CDATA[After decades of soaring cases, one nation has finally turned things around – and experts say the rest of the world should take note]]></description>
             <link>https://www.sciencefocus.com/news/only-one-country-in-the-world-has-reversed-rising-diabetes-rates-remarkable-study-finds</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/only-one-country-in-the-world-has-reversed-rising-diabetes-rates-remarkable-study-finds</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/b11b4fb9-2b67-486a-ad5b-4cfcdf71415a/thumbnails/b7645b59-be2a-438a-bb85-078bde2b799b.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/b11b4fb9-2b67-486a-ad5b-4cfcdf71415a/thumbnails/b7645b59-be2a-438a-bb85-078bde2b799b.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -202,7 +202,7 @@
             <description><![CDATA[In people with genes linked to high platelet counts, aspirin users were three times less likely to develop dementia]]></description>
             <link>https://www.sciencefocus.com/news/this-cheap-common-pill-could-cut-dementia-risk-by-70-for-some-people-study-suggests</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/this-cheap-common-pill-could-cut-dementia-risk-by-70-for-some-people-study-suggests</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/459e8b55-ebf9-42d7-b43c-b270df49592b/thumbnails/b8a8e02f-840a-463b-b603-6c37d98d40b5.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/459e8b55-ebf9-42d7-b43c-b270df49592b/thumbnails/b8a8e02f-840a-463b-b603-6c37d98d40b5.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -211,7 +211,7 @@
             <description><![CDATA[An electric comb helped regrow almost all the hair lost by bald mice in just 28 days. Could the technology work in humans?]]></description>
             <link>https://www.sciencefocus.com/news/comb-hair-loss-mice-balding</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/comb-hair-loss-mice-balding</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/19a4d864-695d-45dc-ad69-f8d2593441cf/thumbnails/a58d219a-a1ef-473d-926c-1f073519189a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/19a4d864-695d-45dc-ad69-f8d2593441cf/thumbnails/a58d219a-a1ef-473d-926c-1f073519189a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -220,7 +220,7 @@
             <description><![CDATA[British sexual habits have changed significantly since 2010 – and even more so compared to 1990]]></description>
             <link>https://www.sciencefocus.com/science/sex-lives-britain-natsal</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/science/sex-lives-britain-natsal</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/dbccdd00-e0f1-4b8c-ae65-fab559df9a90/thumbnails/bccfdbfc-bd4a-432b-a607-185c7c142516.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/dbccdd00-e0f1-4b8c-ae65-fab559df9a90/thumbnails/bccfdbfc-bd4a-432b-a607-185c7c142516.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -229,7 +229,7 @@
             <description><![CDATA[DNA from more than a million bugs suggests at least a third of the state's insects have never been collected]]></description>
             <link>https://www.sciencefocus.com/news/experts-have-just-discovered-thousands-of-new-insect-species-hiding-in-california</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/experts-have-just-discovered-thousands-of-new-insect-species-hiding-in-california</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/d79e5988-1bb4-4f29-a177-2920eb1bd78b/thumbnails/5a71f346-a08c-4b89-9cf8-1cd1807149ee.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/d79e5988-1bb4-4f29-a177-2920eb1bd78b/thumbnails/5a71f346-a08c-4b89-9cf8-1cd1807149ee.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -238,7 +238,7 @@
             <description><![CDATA[This is normally the place where I would talk about an incredible experiment, a test of gravity and the hunt for a theory of everything. But I’m given pause by the recent passing of Sir Patrick Stewart. He was just an actor, you might say, not a scientist, so why talk about him here? I think most of us would agree that art – and yes, science fiction and acting are both arts – has taught the world more about science than any newspaper or magazine. We all knew him as Captain Jean-Luc Picard, a singular, erudite voice who navigated the morality of a complicated and chaotic Universe. Picard taught the world a thing or two: that male role models could come in all shapes and sizes, that humility makes great leaders and that mistakes aren’t weaknesses. But there’s a greater lesson I once learned from Patrick Stewart. In 2013, he gave a speech to the Oxford Union – and thankfully you can watch the whole thing on YouTube (bit.ly/SirPSOxfordAddress). Patrick was there to talk about the importance of art, and of acting, and so he read out the words of Karl Paulnack, an American pianist, teacher and speaker. One of the most profound musical compositions, Paulnack said, is A Quartet for the End of Time, written by French composer Olivier Messiaen. In 1940, Messiaen was captured by German forces and taken to a prisoner-of-war camp. There, he was lucky enough to meet a sympathetic prison guard, who gave him the pen and paper upon which he composed this piece of music. It was performed by a cellist, a violinist and a clarinettist who were imprisoned with him. Given what we know about life in the camps, said Paulnack, why would anyone waste their energy writing or playing music? They had barely enough to stay warm and escape torture. So why bother with music? The only conclusion is that art is essential to life. Art, he said, was a part of survival. It’s one of the ways we say: I am alive and my life has meaning. Karl Paulnack’s words, as shared by Patrick Stewart – as good a theory of everything as I’ve ever heard.]]></description>
             <link>https://www.sciencefocus.com/news/new-issue-where-gravity-begins</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/new-issue-where-gravity-begins</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/e1a22597-62c5-4856-b2a9-544343f8c23e/thumbnails/a6b04597-ad0b-47e5-8ccf-9d181b29f0a9.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/e1a22597-62c5-4856-b2a9-544343f8c23e/thumbnails/a6b04597-ad0b-47e5-8ccf-9d181b29f0a9.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -247,7 +247,7 @@
             <description><![CDATA[A century-old suspicion about Egypt’s first kings may finally have the evidence to back it up – and it’s grisly]]></description>
             <link>https://www.sciencefocus.com/news/some-very-creepy-secrets-of-ancient-egypts-human-sacrifices-have-been-uncovered</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/some-very-creepy-secrets-of-ancient-egypts-human-sacrifices-have-been-uncovered</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/84288e1b-03de-4b77-b0bd-a2d7d46d3c16/thumbnails/14dafe1b-45bf-4d12-bd0f-64d06765bb6e.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/84288e1b-03de-4b77-b0bd-a2d7d46d3c16/thumbnails/14dafe1b-45bf-4d12-bd0f-64d06765bb6e.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -256,7 +256,7 @@
             <description><![CDATA[Tunnels, archways and giant bubbles of light: a new study maps what people see when they nearly die]]></description>
             <link>https://www.sciencefocus.com/news/experts-asked-50-people-to-draw-their-near-death-experiences-and-the-strangest-pattern-emerged</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/experts-asked-50-people-to-draw-their-near-death-experiences-and-the-strangest-pattern-emerged</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2ee0bbd6-196f-41ee-a693-b67e7d400306/thumbnails/d94f85e3-ce7a-41c0-b150-2b90ca0c866c.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2ee0bbd6-196f-41ee-a693-b67e7d400306/thumbnails/d94f85e3-ce7a-41c0-b150-2b90ca0c866c.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -265,7 +265,7 @@
             <description><![CDATA[The winners of this year’s Nikon Small World competition reveal the strange, beautiful detail hidden in the tiniest things]]></description>
             <link>https://www.sciencefocus.com/news/can-you-work-out-what-this-is-in-under-20-seconds</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/can-you-work-out-what-this-is-in-under-20-seconds</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/be443094-8cee-4539-816e-567ee68da7dd/thumbnails/1b3a5ea3-e7dc-462a-957e-acada6330a03.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/be443094-8cee-4539-816e-567ee68da7dd/thumbnails/1b3a5ea3-e7dc-462a-957e-acada6330a03.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -274,7 +274,7 @@
             <description><![CDATA[Scientists have found a fungus no standard drug can treat – and there are likely more cases out there]]></description>
             <link>https://www.sciencefocus.com/the-human-body/escalating-threat-a-deadly-fungus-no-standard-drug-can-treat-could-be-spreading-undetected-warn-experts</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/the-human-body/escalating-threat-a-deadly-fungus-no-standard-drug-can-treat-could-be-spreading-undetected-warn-experts</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/007b7b5f-1611-491e-99c6-7bc88ed1351b/thumbnails/36c1db00-beb7-4bc8-bae3-051e9898a131.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/007b7b5f-1611-491e-99c6-7bc88ed1351b/thumbnails/36c1db00-beb7-4bc8-bae3-051e9898a131.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -283,7 +283,7 @@
             <description><![CDATA[Was The Starry Night painted a month later than first believed? Experts are divided]]></description>
             <link>https://www.sciencefocus.com/news/we-might-finally-know-exactly-when-this-van-gogh-masterpiece-was-painted</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/we-might-finally-know-exactly-when-this-van-gogh-masterpiece-was-painted</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/c71e721d-cd8d-4c7b-ab9d-557705d26996/thumbnails/ffc75ca3-3216-4147-9184-edbe54b26d1a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/c71e721d-cd8d-4c7b-ab9d-557705d26996/thumbnails/ffc75ca3-3216-4147-9184-edbe54b26d1a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -292,7 +292,7 @@
             <description><![CDATA[Waste not, want not]]></description>
             <link>https://www.sciencefocus.com/news/youre-likely-throwing-away-the-healthiest-part-of-fruit-warn-experts</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/youre-likely-throwing-away-the-healthiest-part-of-fruit-warn-experts</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/671ebade-5771-44e8-87f0-054dc6379c8d/thumbnails/08a29ded-7487-425f-bd9e-5d58af2ddfd7.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/671ebade-5771-44e8-87f0-054dc6379c8d/thumbnails/08a29ded-7487-425f-bd9e-5d58af2ddfd7.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -301,7 +301,7 @@
             <description><![CDATA[Could all of this have happened before? And might it happen again?]]></description>
             <link>https://www.sciencefocus.com/space/big-bounce-expansion-cosmology2</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/space/big-bounce-expansion-cosmology2</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/741e6453-0e44-4d41-84cb-db9f6ca16ab9/thumbnails/ad43a12c-bf39-4fd7-b56d-f2b66b2815c5.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/741e6453-0e44-4d41-84cb-db9f6ca16ab9/thumbnails/ad43a12c-bf39-4fd7-b56d-f2b66b2815c5.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -310,7 +310,7 @@
             <description><![CDATA[Thousands have had the procedure in China, with dramatic stories of recovery. But experts remain deeply divided on the evidence]]></description>
             <link>https://www.sciencefocus.com/news/new-treatment-reverse-alzheimers</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/news/new-treatment-reverse-alzheimers</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/52418f6f-b8d8-4162-92bf-60406defe870/thumbnails/6bfc1d23-e8be-4846-8d5b-6c0899249261.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/52418f6f-b8d8-4162-92bf-60406defe870/thumbnails/6bfc1d23-e8be-4846-8d5b-6c0899249261.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -319,7 +319,7 @@
             <description><![CDATA[A new high-tech device reduced blood sugar levels and body weight in early trials on mice]]></description>
             <link>https://www.sciencefocus.com/the-human-body/a-drug-free-treatment-for-diabetes-and-obesity-is-within-reach-say-experts-and-its-not-exercise</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/the-human-body/a-drug-free-treatment-for-diabetes-and-obesity-is-within-reach-say-experts-and-its-not-exercise</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/5f869256-8435-4ce4-af1d-d479c8baa1c7/thumbnails/3e07873e-0824-47c2-809e-6d072b7899a4.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/5f869256-8435-4ce4-af1d-d479c8baa1c7/thumbnails/3e07873e-0824-47c2-809e-6d072b7899a4.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -328,7 +328,7 @@
             <description><![CDATA[We explore how the carbon cycle’s delicate balance lies in an invisible world underground.]]></description>
             <link>https://www.sciencefocus.com/advertisement-feature/britains-biggest-carbon-store-is-hidden-beneath-our-forests-and-it-can-help-to-future-proof-our-planet</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/advertisement-feature/britains-biggest-carbon-store-is-hidden-beneath-our-forests-and-it-can-help-to-future-proof-our-planet</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/50127970-c84b-43f3-a0c7-60f92c6780f1/thumbnails/a49d68a7-df4f-443a-82ba-b77faf27aabb.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/50127970-c84b-43f3-a0c7-60f92c6780f1/thumbnails/a49d68a7-df4f-443a-82ba-b77faf27aabb.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -337,7 +337,7 @@
             <description><![CDATA[We're likely over-consuming the world's most profitable nutrient – and it’s wrecking our waistlines.]]></description>
             <link>https://www.sciencefocus.com/the-human-body/overeating-protein-driving-up-fat-levels2</link>
             <guid isPermaLink="true">https://www.sciencefocus.com/the-human-body/overeating-protein-driving-up-fat-levels2</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:00 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:10 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/731d3060-95c8-42fc-96d4-20cf2913485c/thumbnails/137cdbbe-0283-47f7-8c51-b398f65b24d0.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/731d3060-95c8-42fc-96d4-20cf2913485c/thumbnails/137cdbbe-0283-47f7-8c51-b398f65b24d0.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -346,7 +346,7 @@
             <description><![CDATA[Researchers from British Antarctic Survey have finished a groundbreaking imaging survey of the region’s penguin colonies]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/birds/bas-aerial-survey</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/birds/bas-aerial-survey</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/7bdf4e54-398f-4c45-936c-0495e3b38e41/thumbnails/0f5fccbd-9da4-4d35-a57f-b11918b66999.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/7bdf4e54-398f-4c45-936c-0495e3b38e41/thumbnails/0f5fccbd-9da4-4d35-a57f-b11918b66999.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -355,7 +355,7 @@
             <description><![CDATA[In a scientific first, researchers discovered that a pregnant porbeagle was eaten by another shark.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/enormous-shark-swallowed-bigger-shark</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/enormous-shark-swallowed-bigger-shark</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/353ede99-23a4-4274-b061-3512d71c076a/thumbnails/b5eab53b-3ed2-4441-b008-c681e5bbdfb5.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/353ede99-23a4-4274-b061-3512d71c076a/thumbnails/b5eab53b-3ed2-4441-b008-c681e5bbdfb5.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -364,7 +364,7 @@
             <description><![CDATA[The affected birds are being cared for by health experts from the Oiled Wildlife Care Network.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/oiled-birds-rescue-california</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/oiled-birds-rescue-california</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/0c4a3dcd-a695-4509-8ca4-99c2092fc6aa/thumbnails/445b4fbc-5342-402c-a55d-5bfbf4beb76a.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/0c4a3dcd-a695-4509-8ca4-99c2092fc6aa/thumbnails/445b4fbc-5342-402c-a55d-5bfbf4beb76a.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -373,7 +373,7 @@
             <description><![CDATA[Big-eyed fish, curious-looking brittle stars and white squat lobsters are all living at the wrecked ship, which sank to the bottom of the Atlantic Ocean more than 100 years ago.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/titanic-shipwreck-animals</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/titanic-shipwreck-animals</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/c0257835-81b5-4d36-9dd4-4f8cce7f964e/thumbnails/eec4c440-5517-4d07-b3cb-390aaaf12a35.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/c0257835-81b5-4d36-9dd4-4f8cce7f964e/thumbnails/eec4c440-5517-4d07-b3cb-390aaaf12a35.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -382,7 +382,7 @@
             <description><![CDATA[The discoveries include both living and extinct species]]></description>
             <link>https://www.discoverwildlife.com/prehistoric-life/american-museum-of-natural-history-2026-discoveries</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/prehistoric-life/american-museum-of-natural-history-2026-discoveries</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/6ac8e9ae-87f4-4de9-8443-81afe457811e/thumbnails/3b74cc15-c1f2-44c0-bdc8-aac6a7980065.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/6ac8e9ae-87f4-4de9-8443-81afe457811e/thumbnails/3b74cc15-c1f2-44c0-bdc8-aac6a7980065.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -391,7 +391,7 @@
             <description><![CDATA[The koalas have been released into a predator-free national park, marking a milestone for koala conservation.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/mammals/baby-koalas-release</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/mammals/baby-koalas-release</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/d6b35134-e346-429c-a815-791e1d26faf7/thumbnails/6513e6cd-0c85-4800-880d-a23e2b4e5a3a.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;crop=0px%2C502px%2C1920px%2C1443px&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/d6b35134-e346-429c-a815-791e1d26faf7/thumbnails/6513e6cd-0c85-4800-880d-a23e2b4e5a3a.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;crop=0px%2C502px%2C1920px%2C1443px&amp;webp=1" medium="image"/>
         </item>
@@ -400,7 +400,7 @@
             <description><![CDATA[A new refuge links two Brazilian parks with protected land in Bolivia, creating a large transnational wildlife corridor]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/mammals/jaguar-wildlife-refuge-brazil-pantanal</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/mammals/jaguar-wildlife-refuge-brazil-pantanal</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/78c5f23a-1e25-4eb4-924f-9e94e851e69c/thumbnails/87657c2a-5571-45c4-bf8c-0167e704d4c1.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/78c5f23a-1e25-4eb4-924f-9e94e851e69c/thumbnails/87657c2a-5571-45c4-bf8c-0167e704d4c1.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -409,7 +409,7 @@
             <description><![CDATA[An unusual lichen is growing more than 6,000 miles away from the site of its initial discovery]]></description>
             <link>https://www.discoverwildlife.com/plant-facts/phyllosymbia-lichen-scottish-highlands-discovery</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/plant-facts/phyllosymbia-lichen-scottish-highlands-discovery</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/1eb1c6f5-9e79-4f91-93e6-66dc63f0112f/thumbnails/cf30b431-5050-430c-a917-6d7e7e435199.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/1eb1c6f5-9e79-4f91-93e6-66dc63f0112f/thumbnails/cf30b431-5050-430c-a917-6d7e7e435199.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -418,7 +418,7 @@
             <description><![CDATA[Tourists were stunned when a pair of orcas tried to hunt a gentoo penguin alongside their ship. Here’s what happened next.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/orca-gentoo-penguin-antarctica-footage</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/orca-gentoo-penguin-antarctica-footage</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/c0ade3e2-7b2f-41a5-a05d-3c3a0b73fbef/thumbnails/5b9bd834-eb39-4e91-8209-53e47285646a.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/c0ade3e2-7b2f-41a5-a05d-3c3a0b73fbef/thumbnails/5b9bd834-eb39-4e91-8209-53e47285646a.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -427,7 +427,7 @@
             <description><![CDATA[California quail genetics are diverging on either side of US freeways 101 and 405 – and it could contribute to their already declining numbers.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/birds/california-quail-gene-flow</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/birds/california-quail-gene-flow</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/cce6514d-d9f9-4dc0-950c-e412afa39524/thumbnails/528ad811-827a-42a0-9658-fe3ad64c15f2.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/cce6514d-d9f9-4dc0-950c-e412afa39524/thumbnails/528ad811-827a-42a0-9658-fe3ad64c15f2.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -436,7 +436,7 @@
             <description><![CDATA[Rainforests can be twice as effective as ordinary forests at reducing a river's peak flow, according to a new study.]]></description>
             <link>https://www.discoverwildlife.com/environment/rainforests-reduce-flooding-uk</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/environment/rainforests-reduce-flooding-uk</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/166ccd52-086e-479b-a7b7-108e86b2a6bb/thumbnails/cd5137df-b3c7-420c-aa9a-f1d5867d09cb.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/166ccd52-086e-479b-a7b7-108e86b2a6bb/thumbnails/cd5137df-b3c7-420c-aa9a-f1d5867d09cb.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -445,7 +445,7 @@
             <description><![CDATA[A new study in north Queensland suggests that giant mangrove crabs may benefit from depressions created by foraging stingrays.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/stingray-pit-giant-mangrove-crab</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/stingray-pit-giant-mangrove-crab</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/e392f943-0bfc-4bf6-9459-dbac1db2eac0/thumbnails/051696b2-2cd2-4b1e-8762-e745d84da527.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/e392f943-0bfc-4bf6-9459-dbac1db2eac0/thumbnails/051696b2-2cd2-4b1e-8762-e745d84da527.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -454,7 +454,7 @@
             <description><![CDATA[Fossil evidence suggests that Spinosaurus engaged in fights with one another]]></description>
             <link>https://www.discoverwildlife.com/dinosaurs/spinosaurus-jaw-puncture-wound</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/dinosaurs/spinosaurus-jaw-puncture-wound</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/4bfbc7c4-ce75-4571-8a53-99980a3aa56c/thumbnails/a9cae8de-6fb8-4f3b-bf43-d71dadec5727.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/4bfbc7c4-ce75-4571-8a53-99980a3aa56c/thumbnails/a9cae8de-6fb8-4f3b-bf43-d71dadec5727.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -463,7 +463,7 @@
             <description><![CDATA[The rosy feather star is the first crinoid to be added to the IUCN Red List of Threatened Species.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/rosy-feather-star-iucn</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/rosy-feather-star-iucn</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/84dcff66-56b6-45bb-85e4-42d2b358af7c/thumbnails/26860f4f-d490-4a5c-9601-5951efd4f321.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/84dcff66-56b6-45bb-85e4-42d2b358af7c/thumbnails/26860f4f-d490-4a5c-9601-5951efd4f321.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -472,7 +472,7 @@
             <description><![CDATA[A new study provides a detailed glimpse into the shark and ray populations around O’ahu island.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/sharks-and-rays-survey-hawaii</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/sharks-and-rays-survey-hawaii</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/d414cd67-7398-4383-9313-6d6b8d9966d0/thumbnails/61619ee3-50e1-496f-ad82-439fd6a13f52.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/d414cd67-7398-4383-9313-6d6b8d9966d0/thumbnails/61619ee3-50e1-496f-ad82-439fd6a13f52.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -481,7 +481,7 @@
             <description><![CDATA[A subartic encounter has left researchers filled with hope]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/mammals/polar-bear-mum-adopted-cub</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/mammals/polar-bear-mum-adopted-cub</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/afdad534-36e4-45d3-84dd-b8ffe8c15623/thumbnails/b297c6a8-0c77-442f-ae61-515319a3c539.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/afdad534-36e4-45d3-84dd-b8ffe8c15623/thumbnails/b297c6a8-0c77-442f-ae61-515319a3c539.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -490,7 +490,7 @@
             <description><![CDATA[Researchers in Australia were astounded when they realised the three-metre shark had regurgitated a whole echidna, spines and all.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/tiger-shark-vomits-echidna-australia</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/tiger-shark-vomits-echidna-australia</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/84e09783-ba10-4f9f-b068-4b3603f0c40f/thumbnails/dc3a9fa6-47dc-4b0f-80eb-8703f433e049.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/84e09783-ba10-4f9f-b068-4b3603f0c40f/thumbnails/dc3a9fa6-47dc-4b0f-80eb-8703f433e049.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -499,7 +499,7 @@
             <description><![CDATA[It took Australian rescuers two days to free the entangled whale from the ropes and buoys]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/humpback-whale-rescue-fishing-net</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/humpback-whale-rescue-fishing-net</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/a4e6c6d0-64a1-43fa-b459-e6fea91cbbdc/thumbnails/cb43d9aa-3f1e-4453-9844-4935ee3707c6.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/a4e6c6d0-64a1-43fa-b459-e6fea91cbbdc/thumbnails/cb43d9aa-3f1e-4453-9844-4935ee3707c6.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -508,7 +508,7 @@
             <description><![CDATA[These extraordinary images captured some hilarious wildlife moments.]]></description>
             <link>https://www.discoverwildlife.com/photography/nikon-comedy-wildlife-awards-2026</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/photography/nikon-comedy-wildlife-awards-2026</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/99d89b7a-fa71-4bf9-8aac-04c3765b1ed4/thumbnails/92a48983-6a56-4f5c-af64-12265ec8e204.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/99d89b7a-fa71-4bf9-8aac-04c3765b1ed4/thumbnails/92a48983-6a56-4f5c-af64-12265ec8e204.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -517,7 +517,7 @@
             <description><![CDATA[The replanting of Tiritiri Matangi has transformed the island and given the endangered hihi bird a safe woodland refuge.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/birds/tiritiri-matangi-new-zealand-reforestation</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/birds/tiritiri-matangi-new-zealand-reforestation</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/ff4a0959-fd7e-4fc7-93c9-2075e51850eb/thumbnails/47323c0d-fccb-48e5-865b-b4bfe76eafc7.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/ff4a0959-fd7e-4fc7-93c9-2075e51850eb/thumbnails/47323c0d-fccb-48e5-865b-b4bfe76eafc7.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -526,7 +526,7 @@
             <description><![CDATA[The discovery was made after a two-year survey across South Korean islands]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/insects-invertebrates/paratheuma-wido-discovery</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/insects-invertebrates/paratheuma-wido-discovery</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/8e714526-d400-44ce-9aaf-349fb1662e11/thumbnails/dc87c424-0b3d-4ce6-babe-fab1719cb76f.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/8e714526-d400-44ce-9aaf-349fb1662e11/thumbnails/dc87c424-0b3d-4ce6-babe-fab1719cb76f.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -535,7 +535,7 @@
             <description><![CDATA[Researchers have discovered that humans sailing to eastern Indonesia before the last ice age carried more than just themselves, they brought live wallabies with them too.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/wallaby-translocation-indonesia</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/wallaby-translocation-indonesia</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/d961c0bd-5667-40b6-9c2b-f486dc681dad/thumbnails/f17318a2-9784-4832-ad47-0b8a8d3b1d9f.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/d961c0bd-5667-40b6-9c2b-f486dc681dad/thumbnails/f17318a2-9784-4832-ad47-0b8a8d3b1d9f.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -544,7 +544,7 @@
             <description><![CDATA[Long whiskers, pointy ears and a squishy snout – scientists just described a new species of dog-faced bat.]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/mammals/molossops-olrogi</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/mammals/molossops-olrogi</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/5de0e4a7-0c0a-40f0-931e-a4a6c789e434/thumbnails/30e49c55-ab10-4f4b-9eb8-96e99235d46d.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/5de0e4a7-0c0a-40f0-931e-a4a6c789e434/thumbnails/30e49c55-ab10-4f4b-9eb8-96e99235d46d.jpeg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
@@ -553,7 +553,7 @@
             <description><![CDATA[Researchers have detailed the feeding mechanisms of the deep-sea anglerfish in a “once in a lifetime” moment]]></description>
             <link>https://www.discoverwildlife.com/animal-facts/marine-animals/deep-sea-anglerfish-filmed-feeding</link>
             <guid isPermaLink="true">https://www.discoverwildlife.com/animal-facts/marine-animals/deep-sea-anglerfish-filmed-feeding</guid>
-            <pubDate>Wed, 23 Dec 2026 16:12:04 GMT</pubDate>
+            <pubDate>Wed, 23 Dec 2026 21:46:16 GMT</pubDate>
             <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/043a1428-9f4b-45c5-b0a7-8eadb0bbf051/thumbnails/f6635c37-ecaa-4c9a-b671-ffdc2cd0f93f.png?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" length="0" type="image/jpeg"/>
             <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/043a1428-9f4b-45c5-b0a7-8eadb0bbf051/thumbnails/f6635c37-ecaa-4c9a-b671-ffdc2cd0f93f.png?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&amp;platform=WEB&amp;w=1200&amp;webp=1" medium="image"/>
         </item>
